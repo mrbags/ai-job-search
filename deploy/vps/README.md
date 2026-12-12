@@ -48,8 +48,10 @@ The scheduled run skips itself until your profile exists (it checks for the `[YO
 
 ```bash
 cd ~/ai-job-search && claude
-# then: /setup
+# accept the "trust this folder" prompt, then: /setup
 ```
+
+Accepting the trust prompt matters: until you do, `claude -p` ignores the repo's own `.claude/settings.json` allow rules, and the scheduled run has only its own `--allowedTools` list to go on.
 
 Copy in job-portal CLIs for your market as described in the main README, then re-run `bash deploy/vps/install.sh` to install their dependencies.
 

@@ -88,7 +88,7 @@ say "Done"
 cat <<MSG
 Next steps:
   1. Make sure Claude Code is signed in on this box: claude auth status
-  2. Fill in your profile: cd $REPO && claude, then run /setup
+  2. Fill in your profile: cd $REPO && claude, accept the folder trust prompt, then run /setup
   3. Try a run now: $REPO/deploy/vps/run-search.sh
   Results land in $REPO/runs/ (latest.md is the newest). Logs: journalctl --user -u ai-job-search
 MSG
