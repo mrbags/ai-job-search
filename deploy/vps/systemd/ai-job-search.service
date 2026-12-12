@@ -1,0 +1,15 @@
+[Unit]
+Description=AI Job Search: scheduled /scrape and /rank
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=@REPO@
+Environment=HOME=@HOME@
+# Optional overrides (or use: systemctl --user edit ai-job-search.service)
+#Environment=JOB_SEARCH_SCRAPE_ARGS=broad
+#Environment=JOB_SEARCH_MODEL=sonnet
+ExecStart=@REPO@/deploy/vps/run-search.sh
+TimeoutStartSec=2h
+Nice=10

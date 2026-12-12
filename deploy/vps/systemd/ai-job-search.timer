@@ -1,0 +1,12 @@
+[Unit]
+Description=Run AI Job Search on weekday mornings
+
+[Timer]
+# Times are in the server's time zone unless you add one, e.g.
+#   OnCalendar=Mon..Fri *-*-* 07:00:00 Europe/London
+OnCalendar=Mon..Fri *-*-* 07:00:00
+RandomizedDelaySec=15m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

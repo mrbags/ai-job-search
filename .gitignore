@@ -121,3 +121,6 @@ company_research/*.json
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# VPS deploy (deploy/vps): per-run search results
+runs/
